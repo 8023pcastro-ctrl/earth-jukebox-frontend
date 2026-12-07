@@ -1,0 +1,18 @@
+# Configuración local y credenciales
+js/config.local.js
+.env
+.env.*
+!.env.example
+
+# Configuración del editor
+.vscode/
+
+# Dependencias, si se incorporan posteriormente
+node_modules/
+
+# Compilaciones antiguas
+unity-build/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
