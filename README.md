@@ -1,5 +1,10 @@
 # Earth Jukebox — Frontend
 
+
+https://github.com/user-attachments/assets/551551a3-9f3d-4a3a-a409-bf1daef519c2
+
+
+
 Interfaz web de Earth Jukebox, un prototipo para explorar datos
 de observación de la Tierra y preparar su sonificación.
 
